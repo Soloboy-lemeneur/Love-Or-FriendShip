@@ -1,0 +1,6 @@
+{
+  "name": "Plateforme Jeux Mobile",
+  "description": "Une application mobile immersive pour jouer à des mini-jeux (dont le célèbre test Love Or Friendship), tchater en temps réel, relever des gages amusants et mesurer sa complicité amicale ou amoureuse.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

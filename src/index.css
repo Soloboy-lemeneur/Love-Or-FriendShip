@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Sora", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-kinetic-bg: #161021;
+  --color-kinetic-dark: #0d0a14;
+  --color-kinetic-rose: #FF007A;
+  --color-kinetic-cyan: #00DBE9;
+  --color-kinetic-glass: rgba(22, 16, 33, 0.65);
+}
+
+/* Custom glowing effects and scrollbars for immersive UI */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0d0a14;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 0, 122, 0.2);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 219, 233, 0.5);
+}
+
+/* Glassmorphism containers with fine luminous borders */
+.kinetic-glass {
+  background: rgba(22, 16, 33, 0.65);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 0, 122, 0.15);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+.kinetic-glass-cyan {
+  background: rgba(22, 16, 33, 0.65);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(0, 219, 233, 0.15);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+/* Neon glow helper effects */
+.glow-btn-rose {
+  box-shadow: 0 0 15px rgba(255, 0, 122, 0.4);
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.glow-btn-rose:hover {
+  box-shadow: 0 0 25px rgba(255, 0, 122, 0.7);
+  transform: translateY(-1px);
+}
+
+.glow-btn-cyan {
+  box-shadow: 0 0 15px rgba(0, 219, 233, 0.4);
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.glow-btn-cyan:hover {
+  box-shadow: 0 0 25px rgba(0, 219, 233, 0.7);
+  transform: translateY(-1px);
+}
+
+/* Stats card glow */
+.glow-card-rose {
+  box-shadow: 0 0 20px rgba(255, 0, 122, 0.1);
+  border: 1px solid rgba(255, 0, 122, 0.25);
+}
+.glow-card-cyan {
+  box-shadow: 0 0 20px rgba(0, 219, 233, 0.1);
+  border: 1px solid rgba(0, 219, 233, 0.25);
+}
+
+/* Scanning pulse line effect */
+.scanline {
+  position: relative;
+  overflow: hidden;
+}
+.scanline::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(to right, transparent, #00DBE9, transparent);
+  animation: scan 4s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes scan {
+  0% { top: 0%; }
+  50% { top: 100%; }
+  100% { top: 0%; }
+}
